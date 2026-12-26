@@ -1,8 +1,7 @@
 export const links = {
   github: 'https://github.com/lilars3600',
   linkedin: 'https://www.linkedin.com/in/lila-simpson',
-  // Set to '/resume.pdf' once the PDF is added to /public.
-  resume: null as string | null,
+  resume: '/resume.pdf' as string | null,
 }
 
 export type Project = {
