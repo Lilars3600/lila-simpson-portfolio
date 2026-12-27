@@ -27,9 +27,10 @@ export function Projects() {
                 <Image
                   src={project.image}
                   alt={project.imageAlt}
-                  width={600}
-                  height={600}
-                  className="aspect-[4/3] h-auto w-full object-cover mix-blend-multiply"
+                  width={1280}
+                  height={960}
+                  sizes="(min-width: 768px) 320px, 100vw"
+                  className="aspect-[4/3] h-auto w-full object-cover object-top"
                 />
                 <span className="absolute top-3 left-3 rounded-full border-2 border-foreground bg-card px-3 py-0.5 text-xs font-semibold">
                   {project.kind}
@@ -64,12 +65,14 @@ export function Projects() {
       </ul>
 
       <div className="flex flex-col gap-1 rounded-2xl border-[2.5px] border-dashed border-foreground p-5 md:flex-row md:items-center md:gap-4">
-        <span className="w-fit rounded-full bg-secondary px-3 py-0.5 text-xs font-semibold">
+        <span className="w-fit shrink-0 rounded-full bg-secondary px-3 py-0.5 text-xs font-semibold whitespace-nowrap">
           In the works
         </span>
         <p className="text-sm leading-relaxed text-muted-foreground">
-          A new app built in VS Code with GitHub Copilot. Not published yet, but
-          coming soon.
+          <span className="font-semibold text-foreground">Money Star</span>
+          {
+            ': a multi-income tracker app designed for contract workers and people with multiple streams of income to easily keep track of their income. Built in VS Code with GitHub Copilot, coming soon.'
+          }
         </p>
       </div>
     </section>

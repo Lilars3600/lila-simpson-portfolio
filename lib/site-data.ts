@@ -25,8 +25,9 @@ export const projects: Project[] = [
     description:
       'My online shop for handmade tie dye and bleached t-shirts, cyanotypes, prints, zines, and buttons, with custom orders and new drops every third Thursday.',
     builtWith: 'Shopify + Sidekick',
-    image: '/images/project-spiders.png',
-    imageAlt: 'Cartoon spider holding up a tie dye t-shirt in front of a web',
+    image: '/images/shot-spidersscrambledweb.png',
+    imageAlt:
+      'Spidersscrambledweb homepage with a row of colorful tie dye shirts and collection thumbnails',
   },
   {
     name: 'Wrap It Up',
@@ -36,8 +37,9 @@ export const projects: Project[] = [
     description:
       'A virtual gift studio. Pick a box shape, wrapping paper, ribbon, and bow, then choose a cozy winter scene for the unwrapping.',
     builtWith: 'Google AI Studio',
-    image: '/images/project-wrap.png',
-    imageAlt: 'Cartoon gift box with a big ribbon bow and falling snowflakes',
+    image: '/images/shot-wrap-it-up.png',
+    imageAlt:
+      'Wrap It Up gift wrap customizer with box shapes, paper patterns, and a live preview under a Christmas tree',
   },
   {
     name: 'Nourish Your Soul',
@@ -47,7 +49,8 @@ export const projects: Project[] = [
     description:
       'A gentle daily check-in for goals across nutrition, movement, and nature, with a mood and energy scale, an optional cycle tracker, and space for reflection.',
     builtWith: 'Google AI Studio',
-    image: '/images/project-nourish.png',
-    imageAlt: 'Cartoon sprout in a pot holding a small journal',
+    image: '/images/shot-nourish-your-soul.png',
+    imageAlt:
+      'Nourish Your Soul daily check-in screen with a date picker, goals area, and mood and energy section',
   },
 ]
