@@ -68,12 +68,17 @@ export function Projects() {
         <span className="w-fit shrink-0 rounded-full bg-secondary px-3 py-0.5 text-xs font-semibold whitespace-nowrap">
           In the works
         </span>
-        <p className="text-sm leading-relaxed text-muted-foreground">
-          <span className="font-semibold text-foreground">Money Star</span>
-          {
-            ': a multi-income tracker app designed for contract workers and people with multiple streams of income to easily keep track of their income. Built in VS Code with GitHub Copilot, coming soon.'
-          }
-        </p>
+        <div className="flex flex-col gap-2">
+          <p className="text-sm leading-relaxed text-muted-foreground">
+            <span className="font-semibold text-foreground">Money Star</span>
+            {
+              ': a multi-income tracker app designed for contract workers and people with multiple streams of income to easily track their earnings. Coming soon.'
+            }
+          </p>
+          <span className="text-xs font-semibold text-primary">
+            Built with VS Code + GitHub Copilot
+          </span>
+        </div>
       </div>
     </section>
   )

@@ -17,17 +17,16 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    // Zero-width spaces let the long single-word name wrap cleanly in narrow cards.
-    name: 'Spiders\u200Bscrambled\u200Bweb',
-    kind: 'Website',
-    url: 'https://spidersscrambledweb.com',
-    displayUrl: 'spidersscrambledweb.com',
+    name: 'Nourish Your Soul',
+    kind: 'App',
+    url: 'https://nourish-your-soul.ai.studio',
+    displayUrl: 'nourish-your-soul.ai.studio',
     description:
-      'My online shop for handmade tie dye and bleached t-shirts, cyanotypes, prints, zines, and buttons, with custom orders and new drops every third Thursday.',
-    builtWith: 'Shopify + Sidekick',
-    image: '/images/shot-spidersscrambledweb.png',
+      'A customizable daily habit tracking app designed to support mental and physical wellbeing. Set goals across nutrition, movement, connection and learning, celebrate your progress and view your stats. Complete with mood and energy scales, an optional cycle tracker and space for daily reflection.',
+    builtWith: 'Google AI Studio',
+    image: '/images/shot-nourish-your-soul.png',
     imageAlt:
-      'Spidersscrambledweb homepage with a row of colorful tie dye shirts and collection thumbnails',
+      'Nourish Your Soul daily check-in screen with a date picker, goals area, and mood and energy section',
   },
   {
     name: 'Wrap It Up',
@@ -42,15 +41,16 @@ export const projects: Project[] = [
       'Wrap It Up gift wrap customizer with box shapes, paper patterns, and a live preview under a Christmas tree',
   },
   {
-    name: 'Nourish Your Soul',
-    kind: 'App',
-    url: 'https://nourish-your-soul.ai.studio',
-    displayUrl: 'nourish-your-soul.ai.studio',
+    // Zero-width spaces let the long single-word name wrap cleanly in narrow cards.
+    name: 'Spiders\u200Bscrambled\u200Bweb',
+    kind: 'Website',
+    url: 'https://spidersscrambledweb.com',
+    displayUrl: 'spidersscrambledweb.com',
     description:
-      'A customizable daily habit tracking app designed to support mental and physical wellbeing. Set goals across nutrition, movement, connection and learning, celebrate your progress and view your stats. Complete with mood and energy scales, an optional cycle tracker and space for daily reflection.',
-    builtWith: 'Google AI Studio',
-    image: '/images/shot-nourish-your-soul.png',
+      'My online shop specializing in one-of-a-kind handmade tie dye, bleach painted and reverse dyed t-shirts. Add ons include fine art prints, zines and buttons. Custom orders welcome. New products drop every third Thursday.',
+    builtWith: 'Shopify + Sidekick',
+    image: '/images/shot-spidersscrambledweb.png',
     imageAlt:
-      'Nourish Your Soul daily check-in screen with a date picker, goals area, and mood and energy section',
+      'Spidersscrambledweb homepage with a row of colorful tie dye shirts and collection thumbnails',
   },
 ]
