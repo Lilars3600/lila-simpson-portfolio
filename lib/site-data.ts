@@ -35,7 +35,7 @@ export const projects: Project[] = [
     url: 'https://wrap-it-up.ai.studio',
     displayUrl: 'wrap-it-up.ai.studio',
     description:
-      'A virtual gift studio. Pick a box shape, wrapping paper, ribbon, and bow, then choose a cozy winter scene for the unwrapping.',
+      "A virtual gift wrapping studio. Choose your theme and then pick a box, wrapping paper, ribbon style and a fun background scene. Upload your gift and email the full interactive unwrapping experience to your loved one. Great for giving digital gifts or when your physical gift won't arrive in time.",
     builtWith: 'Google AI Studio',
     image: '/images/shot-wrap-it-up.png',
     imageAlt:
@@ -47,7 +47,7 @@ export const projects: Project[] = [
     url: 'https://nourish-your-soul.ai.studio',
     displayUrl: 'nourish-your-soul.ai.studio',
     description:
-      'A gentle daily check-in for goals across nutrition, movement, and nature, with a mood and energy scale, an optional cycle tracker, and space for reflection.',
+      'A customizable daily habit tracking app designed to support mental and physical wellbeing. Set goals across nutrition, movement, connection and learning, celebrate your progress and view your stats. Complete with mood and energy scales, an optional cycle tracker and space for daily reflection.',
     builtWith: 'Google AI Studio',
     image: '/images/shot-nourish-your-soul.png',
     imageAlt:
