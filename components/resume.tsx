@@ -47,19 +47,14 @@ function JobEntry({ job }: { job: Job }) {
         </span>
       </div>
 
-      {job.details && <Bullets items={job.details} />}
-
       {job.roles && (
-        <ul className="flex flex-col gap-4">
+        <ul className="flex flex-col gap-3 pt-2">
           {job.roles.map((role) => (
-            <li key={role.title} className="flex flex-col gap-2">
-              <div className="flex flex-col md:flex-row md:items-baseline md:justify-between md:gap-4">
-                <span className="font-semibold text-primary">{role.title}</span>
-                <span className="shrink-0 text-sm text-muted-foreground">
-                  {role.dates}
-                </span>
-              </div>
-              <Bullets items={role.details} />
+            <li key={role.title} className="flex flex-col md:flex-row md:items-baseline md:justify-between md:gap-4">
+              <span className="font-semibold text-primary">{role.title}</span>
+              <span className="shrink-0 text-sm text-muted-foreground">
+                {role.dates}
+              </span>
             </li>
           ))}
         </ul>
@@ -73,7 +68,7 @@ export function Resume() {
     <section
       id="resume"
       aria-labelledby="resume-heading"
-      className="mx-auto flex w-full max-w-5xl flex-col gap-8 px-5 py-16"
+      className="mx-auto flex w-full max-w-5xl flex-col gap-8 px-5 pt-16 pb-[25px] pl-[20px]"
     >
       <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
         <SectionHeading id="resume-heading" eyebrow="Resume">
@@ -101,8 +96,6 @@ export function Resume() {
           </p>
           <p className="flex flex-wrap gap-x-3 gap-y-1 text-sm text-muted-foreground">
             <span>{resume.pronouns}</span>
-            <span aria-hidden="true">·</span>
-            <span>{resume.location}</span>
             <span aria-hidden="true">·</span>
             <a
               href={`mailto:${resume.email}`}

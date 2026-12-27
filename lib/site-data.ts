@@ -13,6 +13,7 @@ export type Project = {
   builtWith: string
   image: string
   imageAlt: string
+  logo: string
 }
 
 export const projects: Project[] = [
@@ -27,6 +28,7 @@ export const projects: Project[] = [
     image: '/images/shot-nourish-your-soul.png',
     imageAlt:
       'Nourish Your Soul daily check-in screen with a date picker, goals area, and mood and energy section',
+    logo: '/images/logo-nourish-your-soul.png',
   },
   {
     name: 'Wrap It Up',
@@ -39,6 +41,7 @@ export const projects: Project[] = [
     image: '/images/shot-wrap-it-up.png',
     imageAlt:
       'Wrap It Up gift wrap customizer with box shapes, paper patterns, and a live preview under a Christmas tree',
+    logo: '/images/logo-wrap-it-up.png',
   },
   {
     // Zero-width spaces let the long single-word name wrap cleanly in narrow cards.
@@ -52,5 +55,6 @@ export const projects: Project[] = [
     image: '/images/shot-spidersscrambledweb.png',
     imageAlt:
       'Spidersscrambledweb homepage with a row of colorful tie dye shirts and collection thumbnails',
+    logo: '/images/logo-spidersscrambledweb.png',
   },
 ]

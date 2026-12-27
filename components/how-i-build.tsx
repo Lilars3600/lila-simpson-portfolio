@@ -10,7 +10,7 @@ export function HowIBuild() {
       <div className="ink-box flex flex-col gap-6 rounded-2xl bg-primary p-8 text-primary-foreground md:flex-row md:items-start md:gap-12 md:p-12">
         <div className="flex flex-col gap-2 md:w-2/5">
           <p className="text-sm font-semibold tracking-widest text-secondary uppercase">
-            How I build
+            My Process
           </p>
           <h2
             id="how-heading"
