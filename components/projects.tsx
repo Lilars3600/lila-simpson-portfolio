@@ -37,7 +37,7 @@ export function Projects() {
                 </div>
 
                 {/* Logo area */}
-                <div className={`mb-2 flex items-center justify-center ${isSpider ? 'w-full py-0.5' : 'size-16 mx-auto'}`}>
+                <div className={`mb-1 flex items-center justify-center ${isSpider ? 'w-full py-0 px-3' : 'size-16 mx-auto'}`}>
                   <Image
                     src={project.logo}
                     alt=""
@@ -52,11 +52,13 @@ export function Projects() {
                   {project.name}
                 </h3>
 
-                <p className="text-sm leading-relaxed text-muted-foreground mb-5">
+                {/* Description with mt-auto for all cards so their upper/top positioning dynamically matches */}
+                <p className="text-sm leading-relaxed text-muted-foreground mb-5 mt-auto">
                   {project.description}
                 </p>
 
-                <div className="relative mt-auto mb-5 overflow-hidden rounded-xl border-2 border-foreground bg-background">
+                {/* Screenshot positioned consistently */}
+                <div className="relative mb-5 overflow-hidden rounded-xl border-2 border-foreground bg-background">
                   <Image
                     src={project.image}
                     alt={project.imageAlt}
@@ -67,7 +69,7 @@ export function Projects() {
                   />
                 </div>
 
-                <div className="mt-auto flex flex-col gap-1 pt-2 text-xs border-t border-foreground/15">
+                <div className="flex flex-col gap-1 pt-2 text-xs border-t border-foreground/15">
                   <span className="font-semibold text-primary">
                     Built with {project.builtWith}
                   </span>

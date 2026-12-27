@@ -76,13 +76,15 @@ export function Resume() {
         </SectionHeading>
         <div className="flex flex-wrap gap-3">
           {links.resume && (
-            <InkLink href={links.resume} variant="primary" download>
-              Download plain copy (PDF)
-            </InkLink>
+            <>
+              <InkLink href={links.resume} external variant="primary">
+                View plain copy
+              </InkLink>
+              <InkLink href={links.resume} download>
+                Download PDF
+              </InkLink>
+            </>
           )}
-          <InkLink href={links.linkedin} external>
-            View on LinkedIn
-          </InkLink>
         </div>
       </div>
 
@@ -96,13 +98,6 @@ export function Resume() {
           </p>
           <p className="flex flex-wrap gap-x-3 gap-y-1 text-sm text-muted-foreground">
             <span>{resume.pronouns}</span>
-            <span aria-hidden="true">·</span>
-            <a
-              href={`mailto:${resume.email}`}
-              className="font-medium text-primary underline decoration-2 underline-offset-4"
-            >
-              {resume.email}
-            </a>
           </p>
           <p className="max-w-3xl leading-relaxed text-pretty text-foreground">
             {resume.summary}

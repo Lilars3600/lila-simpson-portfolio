@@ -6,7 +6,7 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="mx-auto flex w-full max-w-5xl flex-col gap-6 px-5 pt-6 pb-16 md:pt-12 md:pb-24"
+      className="mx-auto flex w-full max-w-5xl flex-col gap-6 px-5 pt-6 pb-[64px] md:pt-12"
     >
       <h1 className="font-display text-[min(8.5vw,5.75rem)] leading-none whitespace-nowrap text-foreground">
         {"Hi, I'm "}

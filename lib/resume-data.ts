@@ -17,7 +17,6 @@ export const resume = {
   name: 'Lila Simpson',
   pronouns: 'They/them',
   location: '',
-  email: 'lilasimpson24@gmail.com',
   summary:
     'AI training specialist focused on multimodal prompt development, model evaluation, and audio/video annotation. Background in scientific research and machine-learning data labeling with strengths in rubric-based assessment and edge-case resolution.',
   experience: [

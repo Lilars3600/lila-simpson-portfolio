@@ -1,7 +1,7 @@
 export const links = {
   github: 'https://github.com/lilars3600',
   linkedin: 'https://www.linkedin.com/in/lila-simpson',
-  resume: '/resume.pdf' as string | null,
+  resume: '/Lila_Simpson_Resume.pdf' as string | null,
 }
 
 export type Project = {

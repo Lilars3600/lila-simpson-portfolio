@@ -1,4 +1,10 @@
-const tools = ['Shopify + Sidekick', 'Google AI Studio', 'VS Code + GitHub Copilot']
+const tools = [
+  'Shopify + Sidekick',
+  'Google AI Studio',
+  'VS Code + GitHub Copilot',
+  'v0 by Vercel',
+  'Lovable',
+]
 
 export function HowIBuild() {
   return (
@@ -14,16 +20,14 @@ export function HowIBuild() {
           </p>
           <h2
             id="how-heading"
-            className="font-display text-4xl text-balance md:text-5xl"
+            className="font-display text-3xl text-balance md:text-4xl"
           >
-            AI-assisted, idea-led.
+            Human-led, AI-assisted: Original ideas &amp; creative, iterative prompting
           </h2>
         </div>
         <div className="flex flex-1 flex-col gap-5">
           <p className="text-lg leading-relaxed text-pretty">
-            I bring the idea, the design, and the direction for every project,
-            and I use AI development tools to help write the code. That lets me
-            turn personal ideas into real, working websites and apps.
+            I bring original ideas to the table and make all of the decisions regarding design, features and functionality. I lean into fun, interactive and user-friendly UX. Using AI development tools to help, I turn my ideas into real, working websites and apps. For some of my sites, like my online shop, I also manually write and edit pieces of the code so I am familiar with JSON, HTML and CSS. If you have an idea that you want turned into an app or website, no matter what stage your idea is at, contact me and I&apos;ll make it happen!
           </p>
           <ul className="flex flex-wrap gap-2" aria-label="Tools I use">
             {tools.map((tool) => (
