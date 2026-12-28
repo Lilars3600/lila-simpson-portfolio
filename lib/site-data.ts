@@ -20,8 +20,8 @@ export const projects: Project[] = [
   {
     name: 'Nourish Your Soul',
     kind: 'App',
-    url: 'https://nourish-your-soul.ai.studio',
-    displayUrl: 'nourish-your-soul.ai.studio',
+    url: 'https://nourishyoursoul.ai.studio',
+    displayUrl: 'nourishyoursoul.ai.studio',
     description:
       'A customizable daily habit tracking app designed to support mental and physical wellbeing. Set goals across nutrition, movement, connection and learning, celebrate your progress and view your stats. Complete with mood and energy scales, an optional cycle tracker and space for daily reflection.',
     builtWith: 'Google AI Studio',
@@ -33,8 +33,8 @@ export const projects: Project[] = [
   {
     name: 'Wrap It Up',
     kind: 'App',
-    url: 'https://wrap-it-up.ai.studio',
-    displayUrl: 'wrap-it-up.ai.studio',
+    url: 'https://wrapitup.ai.studio',
+    displayUrl: 'wrapitup.ai.studio',
     description:
       "A virtual gift wrapping studio. Choose your theme and then pick a box, wrapping paper, ribbon style and a fun background scene. Upload your gift and email the full interactive unwrapping experience to your loved one. Great for giving digital gifts or when your physical gift won't arrive in time.",
     builtWith: 'Google AI Studio',

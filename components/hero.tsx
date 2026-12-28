@@ -1,4 +1,3 @@
-import Image from 'next/image'
 import { links } from '@/lib/site-data'
 import { InkLink } from '@/components/ink-link'
 
@@ -28,17 +27,6 @@ export function Hero() {
         <InkLink href={links.linkedin} external>
           LinkedIn
         </InkLink>
-      </div>
-      <div className="ink-box mt-2 size-21 overflow-hidden rounded-full bg-card sm:size-24">
-        <Image
-          src="/assets/aistudio/IMG_0716_B_W_1c7932fe.jpg"
-          alt="Portrait of Lila Simpson"
-          width={2885}
-          height={2885}
-          sizes="96px"
-          priority
-          className="h-full w-full object-contain"
-        />
       </div>
     </section>
   )
