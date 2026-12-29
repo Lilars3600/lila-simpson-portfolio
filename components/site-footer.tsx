@@ -279,7 +279,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="mx-auto flex w-full max-w-5xl flex-col sm:flex-row sm:items-center sm:justify-between gap-2 px-5 pb-8 text-sm text-secondary-foreground">
-        <p>&copy; {new Date().getFullYear()} Lila Simpson</p>
+        <p>&copy; 2026 Lila Simpson</p>
         <p>Built with v0 by Vercel and Google AI Studio</p>
       </div>
     </footer>

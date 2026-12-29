@@ -1,5 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  allowedDevOrigins: ['*.run.app', 'localhost'],
   typescript: {
     ignoreBuildErrors: true,
   },
