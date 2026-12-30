@@ -20,21 +20,9 @@ export const metadata: Metadata = {
     'The portfolio of Lila Simpson: personal websites and apps, plus resume, GitHub, and LinkedIn.',
   generator: 'v0.app',
   icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.png',
-      },
-    ],
-    shortcut: ['/icon.png'],
-    apple: '/apple-icon.png',
+    icon: '/icon.png',
+    shortcut: '/icon.png',
+    apple: '/icon.png',
   },
 }
 

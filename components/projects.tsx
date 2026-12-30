@@ -21,6 +21,11 @@ export function Projects() {
     { title: 'View Stats Demo', id: 'EcXPjQK_PFk' },
   ]
 
+  const wrapItUpVideos = [
+    { title: 'Unwrap Demo', id: 'ztel1Awju1U' },
+    { title: 'Wrap Gift Demo', id: 'RZfw8QbVGL8' },
+  ]
+
   return (
     <section
       id="work"
@@ -35,65 +40,112 @@ export function Projects() {
         {projects.map((project) => {
           const isSpider = project.name.includes('Spiders')
           const isNourish = project.name.includes('Nourish Your Soul')
+          const isWrapItUp = project.name.includes('Wrap It Up')
+          const projectVideos = isNourish
+            ? nourishVideos
+            : isWrapItUp
+              ? wrapItUpVideos
+              : null
           return (
             <li key={project.url}>
-              <div className="ink-box group flex flex-col md:flex-row overflow-hidden rounded-2xl bg-card p-6 md:p-8 gap-6 md:gap-8 items-center">
-                {/* Left side: Logo, Title, Badge, Description, BuiltWith */}
-                <div className="flex flex-col flex-1 gap-4 w-full">
-                  <div className="flex items-center justify-between">
-                    <span className="rounded-full border-2 border-foreground bg-background px-3 py-0.5 text-xs font-semibold">
-                      {project.kind}
-                    </span>
-                    <a
-                      href={project.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="md:hidden"
-                    >
-                      <ArrowUpRight
-                        className="size-5 shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 text-foreground"
-                        aria-hidden="true"
-                      />
-                    </a>
-                  </div>
+              <div className="ink-box group flex flex-col overflow-hidden rounded-2xl bg-card p-6 md:p-8 gap-4">
+                {/* Top badge row */}
+                <div className="flex items-center justify-between">
+                  <span className="rounded-full border-2 border-foreground bg-background px-3 py-0.5 text-xs font-semibold">
+                    {project.kind}
+                  </span>
+                  <a
+                    href={project.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="md:hidden"
+                  >
+                    <ArrowUpRight
+                      className="size-5 shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 text-foreground"
+                      aria-hidden="true"
+                    />
+                  </a>
+                </div>
 
-                  <div className="flex flex-col gap-2">
-                    <div className="flex items-center">
-                      <div className={`relative flex items-center ${isSpider ? 'w-40 py-1' : 'size-12'}`}>
-                        <Image
-                          src={project.logo}
-                          alt=""
-                          width={isSpider ? 200 : 48}
-                          height={isSpider ? 60 : 48}
-                          className={isSpider ? 'w-full h-auto object-contain' : 'size-12 object-contain'}
-                        />
+                {/* Main row: Logo/Title/Description on left, Screenshot aligned to top of logo on right */}
+                <div className="flex flex-col md:flex-row gap-6 md:gap-8 items-start">
+                  <div className="flex flex-col flex-1 gap-4 w-full self-stretch">
+                    <div className="flex flex-col gap-2">
+                      <div className="flex items-center">
+                        <div className={`relative flex items-center ${isSpider ? 'w-40 py-1' : 'size-12'}`}>
+                          <Image
+                            src={project.logo}
+                            alt=""
+                            width={isSpider ? 200 : 48}
+                            height={isSpider ? 60 : 48}
+                            className={isSpider ? 'w-full h-auto object-contain' : 'size-12 object-contain'}
+                          />
+                        </div>
                       </div>
+                      <a
+                        href={project.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group/link inline-flex items-center gap-2"
+                      >
+                        <h3 className="font-display text-2xl md:text-3xl leading-tight text-foreground min-w-0 [overflow-wrap:anywhere] underline-offset-4 group-hover/link:underline">
+                          {project.name}
+                        </h3>
+                        <ArrowUpRight
+                          className="hidden md:block size-6 shrink-0 transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5 text-foreground"
+                          aria-hidden="true"
+                        />
+                      </a>
                     </div>
+
+                    <p className="text-sm md:text-base leading-relaxed text-muted-foreground">
+                      {project.description}
+                    </p>
+
+                    {!projectVideos && (
+                      <div className="mt-auto flex flex-col gap-1 pt-3 text-xs border-t border-foreground/15">
+                        <span className="font-semibold text-primary">
+                          Built with {project.builtWith}
+                        </span>
+                        <a
+                          href={project.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-muted-foreground hover:underline"
+                        >
+                          {project.displayUrl}
+                          <span className="sr-only"> (opens in a new tab)</span>
+                        </a>
+                      </div>
+                    )}
+                  </div>
+
+                  {/* Right side: Screenshot aligned with top of logo */}
+                  <div className="w-full md:w-[380px] shrink-0">
                     <a
                       href={project.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group/link inline-flex items-center gap-2"
+                      className="relative block overflow-hidden rounded-xl border-2 border-foreground bg-background"
                     >
-                      <h3 className="font-display text-2xl md:text-3xl leading-tight text-foreground min-w-0 [overflow-wrap:anywhere] underline-offset-4 group-hover/link:underline">
-                        {project.name}
-                      </h3>
-                      <ArrowUpRight
-                        className="hidden md:block size-6 shrink-0 transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5 text-foreground"
-                        aria-hidden="true"
+                      <Image
+                        src={project.image}
+                        alt={project.imageAlt}
+                        width={1280}
+                        height={960}
+                        sizes="(min-width: 768px) 380px, 100vw"
+                        className="aspect-[4/3] h-auto w-full object-cover object-top"
                       />
                     </a>
                   </div>
+                </div>
 
-                  <p className="text-sm md:text-base leading-relaxed text-muted-foreground">
-                    {project.description}
-                  </p>
-
-                  {/* Three video columns for Nourish Your Soul */}
-                  {isNourish && (
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 my-2">
-                      {nourishVideos.map((video, idx) => (
-                        <div key={idx} className="flex flex-col gap-1.5">
+                {/* Demo videos row (uniform size halfway between old 3-col and 2-col widths) */}
+                {projectVideos && (
+                  <>
+                    <div className="flex flex-wrap gap-4 my-2">
+                      {projectVideos.map((video, idx) => (
+                        <div key={idx} className="flex flex-col gap-1.5 w-full sm:w-[202px]">
                           <span className="text-xs font-semibold text-foreground">{video.title}</span>
                           <button
                             type="button"
@@ -118,42 +170,23 @@ export function Projects() {
                         </div>
                       ))}
                     </div>
-                  )}
 
-                  <div className="mt-auto flex flex-col gap-1 pt-3 text-xs border-t border-foreground/15">
-                    <span className="font-semibold text-primary">
-                      Built with {project.builtWith}
-                    </span>
-                    <a
-                      href={project.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-muted-foreground hover:underline"
-                    >
-                      {project.displayUrl}
-                      <span className="sr-only"> (opens in a new tab)</span>
-                    </a>
-                  </div>
-                </div>
-
-                {/* Right side: Screenshot */}
-                <div className="w-full md:w-[380px] shrink-0">
-                  <a
-                    href={project.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="relative block overflow-hidden rounded-xl border-2 border-foreground bg-background"
-                  >
-                    <Image
-                      src={project.image}
-                      alt={project.imageAlt}
-                      width={1280}
-                      height={960}
-                      sizes="(min-width: 768px) 380px, 100vw"
-                      className="aspect-[4/3] h-auto w-full object-cover object-top"
-                    />
-                  </a>
-                </div>
+                    <div className="flex flex-col gap-1 pt-3 text-xs border-t border-foreground/15">
+                      <span className="font-semibold text-primary">
+                        Built with {project.builtWith}
+                      </span>
+                      <a
+                        href={project.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-muted-foreground hover:underline"
+                      >
+                        {project.displayUrl}
+                        <span className="sr-only"> (opens in a new tab)</span>
+                      </a>
+                    </div>
+                  </>
+                )}
               </div>
             </li>
           )
@@ -184,7 +217,7 @@ export function Projects() {
           onClick={() => setActiveVideo(null)}
         >
           <div
-            className="relative w-full max-w-2xl rounded-2xl border-2 border-foreground bg-card p-5 shadow-2xl ink-box"
+            className="relative w-full max-w-4xl rounded-2xl border-2 border-foreground bg-card p-5 shadow-2xl ink-box"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between mb-3">
